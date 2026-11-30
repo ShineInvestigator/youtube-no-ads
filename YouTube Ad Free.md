@@ -25,7 +25,7 @@
 
 <!-- Botón 1 -->
 <div align="center">
-  <a href="https://share.google/9TjN3VXLbVE47G19Q">
+  <a href="https://share.google/2FdtAbRqs8RqfZOv8">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -84,7 +84,7 @@ La mayoría de las guías para eliminar anuncios de YouTube en internet están d
 
 <!-- Botón 2 -->
 <div align="center">
-  <a href="https://share.google/9TjN3VXLbVE47G19Q">
+  <a href="https://share.google/2FdtAbRqs8RqfZOv8">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
@@ -237,7 +237,7 @@ No, sin cargos ocultos ni renovaciones automáticas.
 
 <!-- Botón 3 -->
 <div align="center">
-  <a href="https://share.google/9TjN3VXLbVE47G19Q">
+  <a href="https://share.google/2FdtAbRqs8RqfZOv8">
     <img src="https://img.shields.io/badge/DOWNLOAD-C2185B?style=for-the-badge&logo=google&labelColor=1A1A1A&color=C2185B" alt="Download" />
   </a>
 </div>
